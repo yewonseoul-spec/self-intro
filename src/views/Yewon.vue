@@ -1,6 +1,6 @@
 <template>
   <div class="container">
-    <h1>🙋‍♀️ 자기소개2</h1>
+    <h1>🙋‍♀️ 자기소개3</h1>
 
     <section class="profile">
       <h2>{{ name }}</h2>
